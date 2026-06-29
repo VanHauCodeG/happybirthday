@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="top-notification" class="notification">Chưa đến giờ đâu nha! Hãy đợi đồng hồ đếm ngược về 0 rồi quay lại
+        bấm nhé! 😉</div>
+    <div class="glow-bg"></div>
+
+    <div class="cake-container">
+        <div class="candle">
+            <div class="flame"></div>
+            <div class="smoke"></div>
+        </div>
+        <div class="top-layer">
+            <div class="icing"></div>
+            <div>
+                <p class="dname" style="margin: 20px 0 0 0;">30/06/2007</p>
+            </div>
+        </div>
+        <div class="bottom-layer">
+            <div class="icing"></div>
+            <div>
+                <p class="descrip" style="margin: 30px 0 0 0;">Võ Thị Hồng Gấm</p>
+            </div>
+        </div>
+        <div class="plate"></div>
+    </div>
+
+    <div id="countdown-container">
+        <p id="countdown-label">Sắp đến sinh nhật rồi: </p>
+        <div id="countdown">00d 00h 00m 00s</div>
+    </div>
+
+    <div class="action-container">
+        <div id="mic-instruction">
+            ✨ Hãy thổi mạnh vào micro để mở thư nhoé! ✨
+            <br>
+            hoặc
+        </div>
+        <button id="btn">Bấm vào đây</button>
+
+        <div id="popupModal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <img src="vthg.jpg" alt="Vo Thi Hong Gam" class="photo">
+                <h2 class="mota-title">Happy Birthday! 🎉</h2>
+                <p class="mota-text"></p>
+                <p class="mota stvt" id="stvt-btn">stvt</p>
+            </div>
+        </div>
+    </div>
+    <iframe id="youtube-audio" width="0" height="0" src="https://www.youtube.com/embed/9Tjhzkaj5jQ?enablejsapi=1"
+        frameborder="0" allow="autoplay"></iframe>
+    <audio id="myAudio" src="hpbd.mp3" loop></audio>
+    <audio id="applauseAudio" src="https://assets.mixkit.co/active_storage/sfx/2012/2012-84.wav"></audio>
+
+    <footer>
+        <p>Phát triển bởi <span class="author-name">NguyenVanHau</span> © 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
